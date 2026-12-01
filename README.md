@@ -1,21 +1,21 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f2027,50:203a43,100:2c5364&text=Md.%20Huzaifa%20Islam&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=Full-Stack%20Software%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Md. Huzaifa Islam — Full-Stack Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:1a1b27,55:24283b,100:414868&text=Md.%20Huzaifa%20Islam&fontColor=c0caf5&fontSize=48&fontAlignY=36&desc=Full-Stack%20Software%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Md. Huzaifa Islam — Full-Stack Software Engineer" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=SaaS+Platforms;AI+Agents+%26+RAG;Workflow+Automation;Scalable+Backends+%26+APIs" alt="SaaS Platforms · AI Agents & RAG · Workflow Automation · Scalable Backends & APIs" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=SaaS+Platforms;AI+Agents+%26+RAG;Workflow+Automation;Scalable+Backends+%26+APIs" alt="SaaS Platforms · AI Agents & RAG · Workflow Automation · Scalable Backends & APIs" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Experience-3%2B%20years-38BDF8?style=flat-square&labelColor=0f172a" alt="3+ years experience" />
-  <img src="https://img.shields.io/badge/Based%20in-Bangladesh%20·%20UTC%2B6-38BDF8?style=flat-square&labelColor=0f172a" alt="Based in Bangladesh" />
-  <img src="https://img.shields.io/badge/Education-CSE%20@%20CUET-38BDF8?style=flat-square&labelColor=0f172a" alt="CSE at CUET" />
-  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Contract-14A800?style=flat-square&labelColor=0f172a" alt="Open to freelance and contract work" />
+  <img src="https://img.shields.io/badge/Experience-3%2B%20years-7aa2f7?style=flat-square&labelColor=1a1b27" alt="3+ years experience" />
+  <img src="https://img.shields.io/badge/Based%20in-Bangladesh%20·%20UTC%2B6-bb9af7?style=flat-square&labelColor=1a1b27" alt="Based in Bangladesh" />
+  <img src="https://img.shields.io/badge/Education-CSE%20@%20CUET-7dcfff?style=flat-square&labelColor=1a1b27" alt="CSE at CUET" />
+  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Contract-9ece6a?style=flat-square&labelColor=1a1b27" alt="Open to freelance and contract work" />
 </p>
 
 <p align="center">
-  <a href="https://huzaifaswe.com"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
-  <a href="https://www.upwork.com/freelancers/~017981c3db97bd561c"><img src="https://img.shields.io/badge/Upwork-0f172a?style=for-the-badge&logo=upwork&logoColor=14A800" alt="Upwork" /></a>
-  <a href="https://www.linkedin.com/in/huzaifaswe/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="mailto:huzaifaswe@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://huzaifaswe.com"><img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7aa2f7" alt="Portfolio" /></a>
+  <a href="https://www.upwork.com/freelancers/~017981c3db97bd561c"><img src="https://img.shields.io/badge/Upwork-1a1b27?style=for-the-badge&logo=upwork&logoColor=9ece6a" alt="Upwork" /></a>
+  <a href="https://www.linkedin.com/in/huzaifaswe/"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7dcfff" alt="LinkedIn" /></a>
+  <a href="mailto:huzaifaswe@gmail.com"><img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=f7768e" alt="Email" /></a>
 </p>
 
 <br/>
@@ -27,27 +27,27 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OpenAI-0f172a?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Anthropic-0f172a?style=flat-square&logo=anthropic&logoColor=D97757" alt="Anthropic" />
-  <img src="https://img.shields.io/badge/Gemini-0f172a?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini" />
-  <img src="https://img.shields.io/badge/n8n-0f172a?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n" />
-  <img src="https://img.shields.io/badge/BullMQ-0f172a?style=flat-square&logo=redis&logoColor=DC382D" alt="BullMQ" />
-  <img src="https://img.shields.io/badge/pgvector-0f172a?style=flat-square&logo=postgresql&logoColor=4169E1" alt="pgvector" />
-  <img src="https://img.shields.io/badge/Stripe-0f172a?style=flat-square&logo=stripe&logoColor=635BFF" alt="Stripe" />
-  <img src="https://img.shields.io/badge/Playwright-0f172a?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright" />
+  <img src="https://img.shields.io/badge/OpenAI-1a1b27?style=flat-square&logo=openai&logoColor=c0caf5" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Anthropic-1a1b27?style=flat-square&logo=anthropic&logoColor=c0caf5" alt="Anthropic" />
+  <img src="https://img.shields.io/badge/Gemini-1a1b27?style=flat-square&logo=googlegemini&logoColor=c0caf5" alt="Gemini" />
+  <img src="https://img.shields.io/badge/n8n-1a1b27?style=flat-square&logo=n8n&logoColor=c0caf5" alt="n8n" />
+  <img src="https://img.shields.io/badge/BullMQ-1a1b27?style=flat-square&logo=redis&logoColor=c0caf5" alt="BullMQ" />
+  <img src="https://img.shields.io/badge/pgvector-1a1b27?style=flat-square&logo=postgresql&logoColor=c0caf5" alt="pgvector" />
+  <img src="https://img.shields.io/badge/Stripe-1a1b27?style=flat-square&logo=stripe&logoColor=c0caf5" alt="Stripe" />
+  <img src="https://img.shields.io/badge/Playwright-1a1b27?style=flat-square&logo=playwright&logoColor=c0caf5" alt="Playwright" />
 </p>
 
 <br/>
 
-<h3 align="center">GitHub Activity</h3>
+<h3 align="center">GitHub Stats</h3>
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Md-Huzaifa-Islam&theme=github_dark" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Md-Huzaifa-Islam&hide_border=true&background=0d1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Contribution streak" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Md-Huzaifa-Islam&theme=tokyonight&show_icons=true&hide_border=true&hide_rank=true&include_all_commits=true&count_private=true&border_radius=10" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=Md-Huzaifa-Islam&theme=tokyonight&layout=compact&hide_border=true&langs_count=6&border_radius=10" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img width="96%" src="https://ghchart.rshah.org/38BDF8/Md-Huzaifa-Islam" alt="Contribution chart" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Md-Huzaifa-Islam&theme=tokyonight&hide_border=true&border_radius=10" alt="Contribution streak" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2c5364,50:203a43,100:0f2027&text=Let's%20build%20something&fontColor=ffffff&fontSize=22&fontAlignY=65" width="100%" alt="Let's build something" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:414868,45:24283b,100:1a1b27&text=Let's%20build%20something&fontColor=c0caf5&fontSize=22&fontAlignY=65" width="100%" alt="Let's build something" />
