@@ -42,7 +42,7 @@
 <h3 align="center">GitHub Stats</h3>
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Md-Huzaifa-Islam&theme=tokyonight&show_icons=true&hide_border=true&hide_rank=true&include_all_commits=true&count_private=true&border_radius=10" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Md-Huzaifa-Islam&theme=tokyonight&show_icons=true&hide_border=true&hide_rank=true&hide=issues,contribs&include_all_commits=true&count_private=true&border_radius=10" alt="GitHub stats" />
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=Md-Huzaifa-Islam&theme=tokyonight&layout=compact&hide_border=true&langs_count=6&border_radius=10" alt="Top languages" />
 </p>
 
