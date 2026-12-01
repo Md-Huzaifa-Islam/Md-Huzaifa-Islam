@@ -84,12 +84,12 @@ const huzaifa = {
 ### 📈 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Md-Huzaifa-Islam&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=38BDF8&icon_color=38BDF8&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Md-Huzaifa-Islam&theme=github_dark" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=Md-Huzaifa-Islam&hide_border=true&background=0d1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Md-Huzaifa-Islam&bg_color=0d1117&color=c9d1d9&line=38BDF8&point=ffffff&area=true&area_color=38BDF8&hide_border=true&custom_title=Contribution%20graph" alt="Contribution graph" />
+  <img width="98%" src="https://ghchart.rshah.org/38BDF8/Md-Huzaifa-Islam" alt="Contribution chart" />
 </p>
 
 ### 🤝 Let's work together
