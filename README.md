@@ -21,24 +21,24 @@
 <table align="center">
   <tr>
     <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=nextjs,postgres&theme=dark" height="40" alt="" /><br/><br/>
+      <br/><img src="https://cdn.simpleicons.org/nextdotjs/7aa2f7" height="34" alt="" /><br/><br/>
       <b>SaaS Platforms</b><br/>
-      <sub>Multi-tenant apps, auth, roles, billing, dashboards</sub>
+      <sub>Multi-tenant apps, auth, roles, billing, dashboards</sub><br/><br/>
     </td>
     <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/-1a1b27?style=for-the-badge&logo=openai&logoColor=c0caf5" height="40" alt="" /><br/><br/>
-      <b>AI Features & Agents</b><br/>
-      <sub>RAG with citations, tool-calling agents, evals</sub>
+      <br/><img src="https://cdn.simpleicons.org/googlegemini/bb9af7" height="34" alt="" /><br/><br/>
+      <b>AI Features &amp; Agents</b><br/>
+      <sub>RAG with citations, tool-calling agents, evals</sub><br/><br/>
     </td>
     <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/-1a1b27?style=for-the-badge&logo=n8n&logoColor=EA4B71" height="40" alt="" /><br/><br/>
+      <br/><img src="https://cdn.simpleicons.org/n8n/f7768e" height="34" alt="" /><br/><br/>
       <b>Workflow Automation</b><br/>
-      <sub>n8n, queues, webhooks, CRM / email / SMS APIs</sub>
+      <sub>n8n, queues, webhooks, CRM / email / SMS APIs</sub><br/><br/>
     </td>
     <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=nodejs,redis&theme=dark" height="40" alt="" /><br/><br/>
-      <b>Backends & APIs</b><br/>
-      <sub>Concurrency-safe, secure, load-tested services</sub>
+      <br/><img src="https://cdn.simpleicons.org/nodedotjs/9ece6a" height="34" alt="" /><br/><br/>
+      <b>Backends &amp; APIs</b><br/>
+      <sub>Concurrency-safe, secure, load-tested services</sub><br/><br/>
     </td>
   </tr>
 </table>
