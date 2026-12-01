@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:1a1b27,55:24283b,100:414868&text=Md.%20Huzaifa%20Islam&fontColor=c0caf5&fontSize=48&fontAlignY=36&desc=Full-Stack%20Software%20Engineer%20%C2%B7%20SaaS%20%C2%B7%20AI%20%C2%B7%20Automation&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Md. Huzaifa Islam — Full-Stack Software Engineer" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Experience-3%2B%20years-7aa2f7?style=flat-square&labelColor=1a1b27" alt="3+ years experience" />
+  <img src="https://img.shields.io/badge/Experience-2%2B%20years-7aa2f7?style=flat-square&labelColor=1a1b27" alt="2+ years experience" />
   <img src="https://img.shields.io/badge/Based%20in-Bangladesh%20·%20UTC%2B6-bb9af7?style=flat-square&labelColor=1a1b27" alt="Based in Bangladesh" />
   <img src="https://img.shields.io/badge/Education-CSE%20@%20CUET-7dcfff?style=flat-square&labelColor=1a1b27" alt="CSE at CUET" />
   <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Contract-9ece6a?style=flat-square&labelColor=1a1b27" alt="Open to freelance and contract work" />
